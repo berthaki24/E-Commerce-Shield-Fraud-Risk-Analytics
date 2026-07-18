@@ -106,7 +106,7 @@ GROUP BY
 ---
 
 ## 📊 4. Dashboard Insights / Phân tích Giao diện (Power BI)
-![E-Commerce Fraud Risk Dashboard](fraud_dash.jpg)
+![E-Commerce Fraud Risk Dashboard](dash&images/fraud_dash.jpg)
 
 **[EN]** The dashboard utilizes an F-Pattern layout and a consistent purple color palette to guide the user's eye efficiently from high-level metrics down to granular, actionable data.
 **[VN]** Dashboard được thiết kế theo bố cục chữ F kết hợp dải màu tím đồng nhất, dẫn dắt ánh nhìn từ các chỉ số vĩ mô xuống các báo cáo vi mô có tính thực thi cao.
